@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#f8f3f5"/>
+  <text x="200" y="140" text-anchor="middle" font-family="sans-serif" font-size="60" fill="#c4a0b0">🌺</text>
+  <text x="200" y="185" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#b8a0a8">Фото товару</text>
+</svg>
